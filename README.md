@@ -33,18 +33,21 @@ Scenario cultivated area = Observed area × 0.90
 
 ## Report Snapshot
 
-- [**Rainfall analysis**](Dashboard-Screenshots/Page-1.jpg)
-- [**Temperature analysis**](Dashboard-Screenshots/Page-2.jpg)
-- [**Humidity analysis**](Dashboard-Screenshots/Page-3.jpg)
-- [**Yield analysis**](Dashboard-Screenshots/Page-4.jpg)
+### 1. Rainfall Analysis
 
-![Rainfall analysis](Dashboard-Screenshots/Page-1.jpg)
+![Average rainfall by year, season, crop and location](Dashboard-Screenshots/01-rainfall-analysis.webp)
 
-![Temperature analysis](Dashboard-Screenshots/Page-2.jpg)
+### 2. Temperature Analysis
 
-![Humidity analysis](Dashboard-Screenshots/Page-3.jpg)
+![Average temperature by year, season, crop and location](Dashboard-Screenshots/02-temperature-analysis.webp)
 
-![Yield analysis](Dashboard-Screenshots/Page-4.jpg)
+### 3. Humidity Analysis
+
+![Average humidity by year, season, crop and location](Dashboard-Screenshots/03-humidity-analysis.webp)
+
+### 4. Crop Yield Analysis
+
+![Average crop yield by year, season, crop and location](Dashboard-Screenshots/04-crop-yield-analysis.webp)
 
 ## Insights
 
